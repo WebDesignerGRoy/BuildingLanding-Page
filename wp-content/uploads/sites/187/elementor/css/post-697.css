@@ -1,0 +1,685 @@
+.elementor-697 .elementor-element.elementor-element-f553317:not(.elementor-motion-effects-element-type-background),
+.elementor-697 .elementor-element.elementor-element-f553317>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #000000;
+}
+
+.elementor-697 .elementor-element.elementor-element-f553317>.elementor-background-overlay {
+    background-color: #000000;
+    background-image: url("https://templatekit.jegtheme.com/uneet/wp-content/uploads/sites/187/2021/10/MASK-footer.png");
+    background-position: bottom left;
+    background-repeat: no-repeat;
+    background-size: 776px auto;
+    opacity: 0.2;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-f553317 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 0px 10px 20px 10px;
+}
+
+.elementor-697 .elementor-element.elementor-element-cef68aa>.elementor-element-populated {
+    margin: 0px 0px 0px 0px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-d14853d>.elementor-container {
+    max-width: 1170px;
+}
+
+.elementor-697 .elementor-element.elementor-element-d14853d {
+    margin-top: 80px;
+    margin-bottom: 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-f6c657d>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 60px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-f6c657d>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-42ca16c {
+    text-align: left;
+}
+
+.elementor-697 .elementor-element.elementor-element-42ca16c img {
+    width: 60%;
+}
+
+.elementor-697 .elementor-element.elementor-element-d434239 {
+    --divider-border-style: solid;
+    --divider-color: #BF9312;
+    --divider-border-width: 2px;
+}
+
+.elementor-697 .elementor-element.elementor-element-d434239 .elementor-divider-separator {
+    width: 65px;
+    margin: 0 auto;
+    margin-left: 0;
+}
+
+.elementor-697 .elementor-element.elementor-element-d434239 .elementor-divider {
+    text-align: left;
+}
+
+.elementor-697 .elementor-element.elementor-element-d434239>.elementor-widget-container {
+    margin: 5px 0px 5px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-bfe35a1 {
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-697 .elementor-element.elementor-element-bfe35a1>.elementor-widget-container {
+    margin: -5px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-bea3c08>.elementor-element-populated {
+    padding: 0px 0px 0px 10px;
+}
+
+.elementor-697 .elementor-element.elementor-element-1f68963 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-9a9dd44-font-family), Sans-serif;
+    font-size: var( --e-global-typography-9a9dd44-font-size);
+    font-weight: var( --e-global-typography-9a9dd44-font-weight);
+    line-height: var( --e-global-typography-9a9dd44-line-height);
+    letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+    word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(12px/2);
+    margin-left: calc(12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-12px/2);
+    margin-left: calc(-12px/2);
+}
+
+body.rtl .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-12px/2);
+}
+
+body:not(.rtl) .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-icon i {
+    color: var( --e-global-color-b6af9a6);
+    transition: color 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-icon svg {
+    fill: var( --e-global-color-b6af9a6);
+    transition: fill 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item>a {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-text {
+    color: #FFFFFF;
+    transition: color 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item:hover .elementor-icon-list-text {
+    color: var( --e-global-color-b6af9a6);
+}
+
+.elementor-697 .elementor-element.elementor-element-ac30fc1>.elementor-widget-container {
+    margin: 5px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-8434f26>.elementor-element-populated {
+    margin: 0px 0px 0px 0px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 0px;
+    padding: 0px 0px 0px 10px;
+}
+
+.elementor-697 .elementor-element.elementor-element-2672ea1 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-9a9dd44-font-family), Sans-serif;
+    font-size: var( --e-global-typography-9a9dd44-font-size);
+    font-weight: var( --e-global-typography-9a9dd44-font-weight);
+    line-height: var( --e-global-typography-9a9dd44-line-height);
+    letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+    word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+    padding-bottom: calc(12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+    margin-top: calc(12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+    margin-right: calc(12px/2);
+    margin-left: calc(12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items {
+    margin-right: calc(-12px/2);
+    margin-left: calc(-12px/2);
+}
+
+body.rtl .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    left: calc(-12px/2);
+}
+
+body:not(.rtl) .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+    right: calc(-12px/2);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-icon i {
+    color: var( --e-global-color-b6af9a6);
+    transition: color 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-icon svg {
+    fill: var( --e-global-color-b6af9a6);
+    transition: fill 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b {
+    --e-icon-list-icon-size: 14px;
+    --icon-vertical-offset: 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item>.elementor-icon-list-text,
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item>a {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-text {
+    color: #FFFFFF;
+    transition: color 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item:hover .elementor-icon-list-text {
+    color: var( --e-global-color-b6af9a6);
+}
+
+.elementor-697 .elementor-element.elementor-element-7c1433b>.elementor-widget-container {
+    margin: 5px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-f609db5>.elementor-element-populated {
+    margin: 0px 0px 0px 40px;
+    --e-column-margin-right: 0px;
+    --e-column-margin-left: 40px;
+}
+
+.elementor-697 .elementor-element.elementor-element-a9a1f64 .elementor-heading-title {
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-9a9dd44-font-family), Sans-serif;
+    font-size: var( --e-global-typography-9a9dd44-font-size);
+    font-weight: var( --e-global-typography-9a9dd44-font-weight);
+    line-height: var( --e-global-typography-9a9dd44-line-height);
+    letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+    word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-form-control {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    color: #FFFFFF;
+    background-color: #00000000;
+    border-radius: 0px 0px 0px 0px;
+    padding: 16px 20px 16px 0px;
+    border-style: solid;
+    border-width: 0px 0px 1px 0px;
+    border-color: #FFFFFF;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-input-wrapper:not(.jkit-submit-input-holder) {
+    -webkit-box-flex: 80%;
+    -ms-flex: 0 0 80%;
+    flex: 0 0 80%;
+    margin-right: 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-form-control::placeholder {
+    font-family: var( --e-global-typography-text-font-family), Sans-serif;
+    font-size: var( --e-global-typography-text-font-size);
+    font-weight: var( --e-global-typography-text-font-weight);
+    color: #3F3F3F;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-submit-input-holder {
+    align-self: center;
+    -webkit-box-flex: 20%;
+    -ms-flex: 0 0 20%;
+    flex: 0 0 20%;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit {
+    border-radius: 0px 0px 0px 0px;
+    padding: 13px 0px 12px 10px;
+    margin: 0px 0px 0px 0px;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #FFFFFF;
+    color: var( --e-global-color-b6af9a6);
+    background-color: #61CE7000;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-full .jkit-mailchimp-submit {
+    width: 20%;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit svg {
+    fill: var( --e-global-color-b6af9a6);
+    width: 24px;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit:hover {
+    color: #FFFFFF;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit:hover svg {
+    fill: #FFFFFF;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit i {
+    font-size: 24px;
+}
+
+.elementor-697 .elementor-element.elementor-element-509bb01>.elementor-widget-container {
+    margin: 0px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b {
+    --grid-template-columns: repeat(0, auto);
+    --icon-size: 16px;
+    --grid-column-gap: 20px;
+    --grid-row-gap: 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-widget-container {
+    text-align: left;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-social-icon {
+    background-color: #BF9312;
+    --icon-padding: 0.7em;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-social-icon i {
+    color: #FFFFFF;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-social-icon svg {
+    fill: #FFFFFF;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-social-icon:hover {
+    background-color: #FFFFFF;
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-social-icon:hover i {
+    color: var( --e-global-color-b6af9a6);
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b .elementor-social-icon:hover svg {
+    fill: var( --e-global-color-b6af9a6);
+}
+
+.elementor-697 .elementor-element.elementor-element-23bb91b>.elementor-widget-container {
+    margin: 8px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-cc2d7f7>.elementor-container>.elementor-column>.elementor-widget-wrap {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-697 .elementor-element.elementor-element-cc2d7f7 {
+    border-style: solid;
+    border-width: 1px 0px 0px 0px;
+    border-color: #FFFFFF2B;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 60px;
+    margin-bottom: 0px;
+    padding: 20px 0px 0px 0px;
+}
+
+.elementor-697 .elementor-element.elementor-element-cc2d7f7>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-697 .elementor-element.elementor-element-212d022 {
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-accent-font-family), Sans-serif;
+    font-size: var( --e-global-typography-accent-font-size);
+    font-weight: var( --e-global-typography-accent-font-weight);
+}
+
+.elementor-697 .elementor-element.elementor-element-91dc0b7 {
+    text-align: right;
+    color: #FFFFFF;
+    font-family: var( --e-global-typography-accent-font-family), Sans-serif;
+    font-size: var( --e-global-typography-accent-font-size);
+    font-weight: var( --e-global-typography-accent-font-weight);
+}
+
+@media(max-width:1024px) {
+    .elementor-697 .elementor-element.elementor-element-f553317 {
+        padding: 0px 10px 20px 10px;
+    }
+    .elementor-697 .elementor-element.elementor-element-bfe35a1 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-1f68963 .elementor-heading-title {
+        font-size: var( --e-global-typography-9a9dd44-font-size);
+        line-height: var( --e-global-typography-9a9dd44-line-height);
+        letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+        word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+    }
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+        padding-bottom: calc(20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+        margin-top: calc(20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+        margin-right: calc(20px/2);
+        margin-left: calc(20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items {
+        margin-right: calc(-20px/2);
+        margin-left: calc(-20px/2);
+    }
+    body.rtl .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        left: calc(-20px/2);
+    }
+    body:not(.rtl) .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        right: calc(-20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item>a {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-2672ea1 .elementor-heading-title {
+        font-size: var( --e-global-typography-9a9dd44-font-size);
+        line-height: var( --e-global-typography-9a9dd44-line-height);
+        letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+        word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+    }
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child) {
+        padding-bottom: calc(20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child) {
+        margin-top: calc(20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item {
+        margin-right: calc(20px/2);
+        margin-left: calc(20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items {
+        margin-right: calc(-20px/2);
+        margin-left: calc(-20px/2);
+    }
+    body.rtl .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        left: calc(-20px/2);
+    }
+    body:not(.rtl) .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after {
+        right: calc(-20px/2);
+    }
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item>a {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-bc-flex-widget .elementor-697 .elementor-element.elementor-element-f609db5.elementor-column .elementor-widget-wrap {
+        align-items: center;
+    }
+    .elementor-697 .elementor-element.elementor-element-f609db5.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+        align-content: center;
+        align-items: center;
+    }
+    .elementor-697 .elementor-element.elementor-element-f609db5>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 40px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-a9a1f64 .elementor-heading-title {
+        font-size: var( --e-global-typography-9a9dd44-font-size);
+        line-height: var( --e-global-typography-9a9dd44-line-height);
+        letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+        word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-form-control {
+        font-size: var( --e-global-typography-text-font-size);
+        border-radius: 0px 0px 0px 0px;
+        border-width: 0px 0px 1px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-input-wrapper:not(.jkit-submit-input-holder) {
+        -webkit-box-flex: 85%;
+        -ms-flex: 0 0 85%;
+        flex: 0 0 85%;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-form-control::placeholder {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit {
+        border-radius: 0px 0px 0px 0px;
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-full .jkit-mailchimp-submit {
+        width: 15%;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-submit-input-holder {
+        -webkit-box-flex: 15%;
+        -ms-flex: 0 0 15%;
+        flex: 0 0 15%;
+    }
+    .elementor-697 .elementor-element.elementor-element-23bb91b .elementor-widget-container {
+        text-align: left;
+    }
+    .elementor-697 .elementor-element.elementor-element-cc2d7f7 {
+        margin-top: 60px;
+        margin-bottom: 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-212d022 {
+        font-size: var( --e-global-typography-accent-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-91dc0b7 {
+        font-size: var( --e-global-typography-accent-font-size);
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-697 .elementor-element.elementor-element-f553317 {
+        padding: 0px 10px 20px 10px;
+    }
+    .elementor-697 .elementor-element.elementor-element-d14853d {
+        margin-top: 40px;
+        margin-bottom: 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-bfe35a1 {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-bea3c08>.elementor-element-populated {
+        margin: 30px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-1f68963 .elementor-heading-title {
+        font-size: var( --e-global-typography-9a9dd44-font-size);
+        line-height: var( --e-global-typography-9a9dd44-line-height);
+        letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+        word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+    }
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-697 .elementor-element.elementor-element-ac30fc1 .elementor-icon-list-item>a {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-8434f26>.elementor-element-populated {
+        margin: 30px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-2672ea1 .elementor-heading-title {
+        font-size: var( --e-global-typography-9a9dd44-font-size);
+        line-height: var( --e-global-typography-9a9dd44-line-height);
+        letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+        word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+    }
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item>.elementor-icon-list-text,
+    .elementor-697 .elementor-element.elementor-element-7c1433b .elementor-icon-list-item>a {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-f609db5>.elementor-element-populated {
+        margin: 20px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-a9a1f64 .elementor-heading-title {
+        font-size: var( --e-global-typography-9a9dd44-font-size);
+        line-height: var( --e-global-typography-9a9dd44-line-height);
+        letter-spacing: var( --e-global-typography-9a9dd44-letter-spacing);
+        word-spacing: var( --e-global-typography-9a9dd44-word-spacing);
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-form-control {
+        font-size: var( --e-global-typography-text-font-size);
+        padding: 14px 10px 14px 10px;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-input-wrapper:not(.jkit-submit-input-holder) {
+        -webkit-box-flex: 75%;
+        -ms-flex: 0 0 75%;
+        flex: 0 0 75%;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-form-control::placeholder {
+        font-size: var( --e-global-typography-text-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit {
+        padding: 11px 20px 11px 20px;
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-full .jkit-mailchimp-submit {
+        width: 25%;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-submit-input-holder {
+        -webkit-box-flex: 25%;
+        -ms-flex: 0 0 25%;
+        flex: 0 0 25%;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit i {
+        font-size: 24px;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp .jkit-mailchimp-submit svg {
+        width: 24px;
+    }
+    .elementor-697 .elementor-element.elementor-element-509bb01>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-23bb91b>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-cc2d7f7 {
+        margin-top: 40px;
+        margin-bottom: 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-212d022 {
+        text-align: center;
+        font-size: var( --e-global-typography-accent-font-size);
+    }
+    .elementor-697 .elementor-element.elementor-element-0cf269a>.elementor-element-populated {
+        margin: 10px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-697 .elementor-element.elementor-element-91dc0b7 {
+        text-align: center;
+        font-size: var( --e-global-typography-accent-font-size);
+    }
+}
+
+@media(min-width:768px) {
+    .elementor-697 .elementor-element.elementor-element-f6c657d {
+        width: 30%;
+    }
+    .elementor-697 .elementor-element.elementor-element-bea3c08 {
+        width: 16.734%;
+    }
+    .elementor-697 .elementor-element.elementor-element-8434f26 {
+        width: 23.213%;
+    }
+    .elementor-697 .elementor-element.elementor-element-f609db5 {
+        width: 30.024%;
+    }
+}
+
+@media(max-width:1024px) and (min-width:768px) {
+    .elementor-697 .elementor-element.elementor-element-f6c657d {
+        width: 40%;
+    }
+    .elementor-697 .elementor-element.elementor-element-bea3c08 {
+        width: 30%;
+    }
+    .elementor-697 .elementor-element.elementor-element-8434f26 {
+        width: 30%;
+    }
+    .elementor-697 .elementor-element.elementor-element-f609db5 {
+        width: 100%;
+    }
+    .elementor-697 .elementor-element.elementor-element-fe4e762 {
+        width: 55%;
+    }
+    .elementor-697 .elementor-element.elementor-element-0cf269a {
+        width: 45%;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-form-wrapper.extra-fields .jkit-submit-input-holder {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element.elementor-element-509bb01 .jeg-elementor-kit.jkit-mailchimp.jeg-elementor-kit.jkit-mailchimp.style-inline .jkit-form-wrapper.extra-fields .jkit-input-wrapper:nth-last-child(2) {
+        margin-right: 0 !important;
+    }
+}
